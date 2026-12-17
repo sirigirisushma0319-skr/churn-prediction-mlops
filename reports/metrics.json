@@ -1,0 +1,52 @@
+{
+  "selected_model": "logistic_regression",
+  "leaderboard": {
+    "baseline_majority": {
+      "cv_roc_auc_mean": 0.5,
+      "cv_roc_auc_std": 0.0
+    },
+    "logistic_regression": {
+      "cv_roc_auc_mean": 0.7832509486119192,
+      "cv_roc_auc_std": 0.021392488485310272
+    },
+    "random_forest": {
+      "cv_roc_auc_mean": 0.7686927780560047,
+      "cv_roc_auc_std": 0.02594334529881792
+    },
+    "hist_gradient_boosting": {
+      "cv_roc_auc_mean": 0.7599208703244178,
+      "cv_roc_auc_std": 0.024034385588947393
+    }
+  },
+  "holdout_metrics_at_cost_threshold": {
+    "roc_auc": 0.8083094034467911,
+    "pr_auc": 0.5079695858528188,
+    "precision": 0.3924611973392461,
+    "recall": 0.759656652360515,
+    "f1": 0.5175438596491229,
+    "threshold": 0.5199999999999999
+  },
+  "holdout_metrics_at_0.5": {
+    "roc_auc": 0.8083094034467911,
+    "pr_auc": 0.5079695858528188,
+    "precision": 0.3807531380753138,
+    "recall": 0.7811158798283262,
+    "f1": 0.5119549929676512,
+    "threshold": 0.5
+  },
+  "permutation_importance_roc_auc": {
+    "contract": 0.1543,
+    "monthly_charges": 0.0466,
+    "tenure_months": 0.0455,
+    "num_support_tickets": 0.0104,
+    "internet_service": 0.0058,
+    "total_charges": 0.004,
+    "tech_support": 0.003,
+    "payment_method": 0.0027,
+    "paperless_billing": 0.0022,
+    "senior_citizen": 0.0005
+  },
+  "class_balance_positive_rate": 0.19433333333333333,
+  "n_samples": 6000,
+  "seed": 42
+}

@@ -1,0 +1,51 @@
+{
+  "n_rows": 2000,
+  "max_psi": 1.0489862829983387,
+  "features": {
+    "tenure_months": {
+      "psi": 0.3586,
+      "status": "significant"
+    },
+    "monthly_charges": {
+      "psi": 1.049,
+      "status": "significant"
+    },
+    "total_charges": {
+      "psi": 0.0373,
+      "status": "stable"
+    },
+    "num_support_tickets": {
+      "psi": 0.0008,
+      "status": "stable"
+    },
+    "contract": {
+      "psi": 0.0822,
+      "status": "stable"
+    },
+    "internet_service": {
+      "psi": 0.0306,
+      "status": "stable"
+    },
+    "payment_method": {
+      "psi": 0.0025,
+      "status": "stable"
+    },
+    "tech_support": {
+      "psi": 0.0002,
+      "status": "stable"
+    },
+    "paperless_billing": {
+      "psi": 0.0,
+      "status": "stable"
+    },
+    "senior_citizen": {
+      "psi": 0.0,
+      "status": "stable"
+    }
+  },
+  "drifted_features": [
+    "tenure_months",
+    "monthly_charges"
+  ],
+  "retrain_recommended": true
+}
